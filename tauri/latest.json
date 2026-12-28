@@ -1,15 +1,15 @@
 {
-  "version": "3.16.0",
-  "notes": "Modus 3.16.0",
-  "pub_date": "2026-12-28T02:04:04.480Z",
+  "version": "3.17.0",
+  "notes": "Modus 3.17.0",
+  "pub_date": "2026-12-28T05:20:32.024Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWGZkUW5ya0JsRjMxSTF4YmhzV1A1UGtha2VhOGhIcmhsMUJPQytuaDFyVjV6elBUSjlKSXNxOWJsZmR2enc0Uy9GR3VlWndsL2hMQnc4YlJzSk9Gd2VIaExKb29rVVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDIzMzc0CWZpbGU6TW9kdXMtMy4xNi4wLmFwcC50YXIuZ3oKWHI2MzNLZVNRTDBEb0g5VTU4a0FQd0Q2S0hsWTBpU3Iwb2pOeHBDN0Z0Y0xZUko5M2I5ajh4OE5NRnVwSGpvM3RpQ1RUeFd3WDJ3UHZGR2hBRHpSQ0E9PQo=",
-      "url": "https://github.com/Promostrat/modus-releases/releases/download/v3.16.0/Modus-3.16.0.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWGZkUW5ya0JsRjU5aURSZjAxL3AwZk5XVmtMeEtnUHRSelZPSHZDZDNIdjNBYUdnQXBUbmlPQ3dlYlRZUlM4WG02Ykxad2U1Y25wNUtzd1FyKzJ2YVhHOURxN29sWlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDM0OTY4CWZpbGU6TW9kdXMtMy4xNy4wLmFwcC50YXIuZ3oKN0Q5bzBSWnRBYXI0M01rSG1Ka1lQVnFuRjlleVE5K2RiK3MzU0UvNzBOK1ZtU2tuU1dTYXJya0ZkWmhyaEl3dVhSc21NYVJZUjBjZGRLeFBKMEtWQXc9PQo=",
+      "url": "https://github.com/Promostrat/modus-releases/releases/download/v3.17.0/Modus-3.17.0.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWGZkUW5ya0JsRjMxSTF4YmhzV1A1UGtha2VhOGhIcmhsMUJPQytuaDFyVjV6elBUSjlKSXNxOWJsZmR2enc0Uy9GR3VlWndsL2hMQnc4YlJzSk9Gd2VIaExKb29rVVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDIzMzc0CWZpbGU6TW9kdXMtMy4xNi4wLmFwcC50YXIuZ3oKWHI2MzNLZVNRTDBEb0g5VTU4a0FQd0Q2S0hsWTBpU3Iwb2pOeHBDN0Z0Y0xZUko5M2I5ajh4OE5NRnVwSGpvM3RpQ1RUeFd3WDJ3UHZGR2hBRHpSQ0E9PQo=",
-      "url": "https://github.com/Promostrat/modus-releases/releases/download/v3.16.0/Modus-3.16.0.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRWGZkUW5ya0JsRjU5aURSZjAxL3AwZk5XVmtMeEtnUHRSelZPSHZDZDNIdjNBYUdnQXBUbmlPQ3dlYlRZUlM4WG02Ykxad2U1Y25wNUtzd1FyKzJ2YVhHOURxN29sWlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDM0OTY4CWZpbGU6TW9kdXMtMy4xNy4wLmFwcC50YXIuZ3oKN0Q5bzBSWnRBYXI0M01rSG1Ka1lQVnFuRjlleVE5K2RiK3MzU0UvNzBOK1ZtU2tuU1dTYXJya0ZkWmhyaEl3dVhSc21NYVJZUjBjZGRLeFBKMEtWQXc9PQo=",
+      "url": "https://github.com/Promostrat/modus-releases/releases/download/v3.17.0/Modus-3.17.0.app.tar.gz"
     }
   }
 }
